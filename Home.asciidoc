@@ -1,0 +1,4 @@
+Domain model for the interest service:
+
+An Interest has a Description.
+Some Users have/share many Interests (many-to-many).
